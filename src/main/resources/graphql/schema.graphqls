@@ -1,0 +1,23 @@
+type Employee {
+    id: ID,
+    firstName:String
+    lastName:String
+    email:String
+    phone:String
+    address:String
+}
+
+type Query {
+    getAllEmployees: [Employee]
+    getAllEmployeesByName(firstName:String): [Employee]
+}
+
+
+type Mutation {
+    updateEmployee(employeeId:ID, lastName:String): Employee
+    getAllEmployeesUsingMutation:[Employee]
+}
+
+type Subscription {
+    getAllEmployeesUsingStream: Employee
+}
